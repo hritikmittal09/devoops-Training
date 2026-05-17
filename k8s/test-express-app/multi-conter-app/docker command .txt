@@ -1,0 +1,7 @@
+docker pull philippaul/node-mongo-db:01
+
+To Run MongoDB
+docker run -d -p 27017:27017 --network my-net --name mongo mongo
+
+To Run our Node App
+docker run --network my-net -p 3000:3000 --name myapp philippaul/node-mongo-db:01
